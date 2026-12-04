@@ -1,0 +1,14 @@
+# Vivado: file hasil generate (bisa dibuat ulang dari .xpr + .srcs)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.ioplanning/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+webtalk*
+usage_statistics_webtalk.*
